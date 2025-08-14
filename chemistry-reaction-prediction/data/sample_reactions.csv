@@ -1,0 +1,19 @@
+reactants,products,reaction_type,catalyst,reactant_smiles,product_smiles
+H2+O2,H2O,Combination,None,[H][H].[O][O],O
+Na+Cl2,NaCl,Combination,None,,
+C2H4+O2,C2H4O2,oxidation,Pd,,
+CH4+O2,CO2+H2O,combustion,None,,
+C6H12O6+O2,CO2+H2O,cellular respiration,Enzyme,,
+C2H5OH+O2,CH3COOH+H2O,oxidation,Pt,,
+Fe+O2,Fe2O3,oxidation,None,,
+CaCO3+HCl,CaCl2+H2O+CO2,acid-base reaction,None,,
+2H+O2,2H2O,Combustion,None,,
+2H2+O2,2H2O,Combustion,None,,
+2H2+O2,2H2O,Combustion,None,,
+CH4+2O2,CO2+2H2O,Redox,None,,
+HCL+NaOH,NaOH+H2O,Acid-Base Neutralization,None,,
+C6H5CHO+CH3COCH3,C6H5CH=CHCOCH3,Aldol Condensation (Crossed),None,,
+C6H5CHO+CH3COCH3,C6H5CH=CHCOCH3,Aldol Condensation (Crossed),None,,
+C6H5CHO+CH3COCH3,C6H5CH=CHCOCH3,Aldol Condensation (Crossed),None,,
+C6H5CHO+CH3COCH3,C6H5CH=CHCOCH3,Aldol Condensation (Crossed),None,,
+C6H12O6+O2,CO2 + H2O,Combustion,Enzymes,C(C1C(C(C(C(O1)O)O)O)O)O.[O][O],	O=C=O.O
